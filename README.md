@@ -1,5 +1,6 @@
 # JavaEscape – README du projet
 
+Note : Ce dépôt a été recréé à partir d'une version locale du projet. Il est donc possible que certaines informations liées au dépôt d'origine, telles que l'historique des commits, les branches ou les contributeurs, soient incomplètes ou différentes.
 
 ## 1. Présentation du projet
 JavaEscape est une application JavaFX composée de plusieurs mini jeux et scènes narratives.
